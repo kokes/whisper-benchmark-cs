@@ -2,6 +2,8 @@
 
 - ivysilani jsou nespolehlive, protoze titulky jsou upravovany pro ctivost
 - zkusime stenoprotokoly?
+  - https://www.psp.cz/eknih/2021ps/audio/2025/05/07/index.htm
+     - 11:58 - 12:12	134. schůze, část č. 105 (12:00-12:10)
 
 - TODO: nahral jsem subs, nahrat jeste diffs: 
 
