@@ -1,0 +1,2068 @@
+1
+00:00:00,000 --> 00:00:15,920
+ 80 miliard korun. Tolik podle Andreje Babiša chybí v rozpočtu na příští rok, který připravila odcházející vláda.
+
+2
+00:00:15,920 --> 00:00:18,980
+ Podle hnutí ano, tak bude nezbytné schodek navýšit.
+
+3
+00:00:18,980 --> 00:00:26,680
+ Naopak třeba motoristé, kteří do vlády podle posledních informací mají nastoupit také, mluví o vyrovnaném hospodaření.
+
+4
+00:00:26,680 --> 00:00:33,180
+ Co je a není reálné? Co je rozpočtová odpovědnost? A co veřejné finance potřebují ze všeho nejvíc?
+
+5
+00:00:33,180 --> 00:00:36,960
+ Zeptáme se předsedy Národní rozpočtové rady Mojmíra Hampla. Dobrý večer.
+
+6
+00:00:36,960 --> 00:00:38,740
+ Hezký večer. Děkuji za pozvání.
+
+7
+00:00:38,740 --> 00:00:48,120
+ Tahle vláda přivedla zemi na buben. Slova Andreje Babiše. Je to pravda?
+
+8
+00:00:48,120 --> 00:00:54,140
+ Vy mě určitě nebudete tlačit do toho, abych komentoval konkrétní politické výroky.
+
+9
+00:00:54,140 --> 00:00:55,340
+ Jak jsme tak hrozně na tom jsme?
+
+10
+00:00:56,060 --> 00:01:02,960
+ Z hlediska rozpočtové politiky platí to, co jsme prezentovali na velké tiskové konferenci,
+
+11
+00:01:02,960 --> 00:01:06,240
+ výroční tiskové konferenci minulý týden.
+
+12
+00:01:06,240 --> 00:01:11,000
+ Stav veřejných rozpočtů je lepší, než byl v roce 2021.
+
+13
+00:01:12,380 --> 00:01:22,140
+ Ale rozhodně není na věky dobrý a veřejné rozpočty nejsou uzdravené, nejsou naprosto zdravé.
+
+14
+00:01:22,840 --> 00:01:34,900
+ A zákon o pravidlech rozpočtové odpovědnosti předpokládá v tom stávajícím znění, že bychom se do toho stavu absolutního zdraví měli dostat do roku 2028, ale bude to vyžadovat ještě nějaké úsilí.
+
+15
+00:01:35,120 --> 00:01:45,220
+ Nemochodem i tyto vaše závěry komentoval Andrej Babiš a řekl jste, že nebudete komentovat přímo jeho výroky, ale on řekl, že Národní rozpočtová rada lže doslova.
+
+16
+00:01:45,220 --> 00:01:52,280
+ Řekl Národní rozpočtová rada veřejně lže, že veřejné finance se uzdravují, tak to je fakt skandální, protože to samozřejmě není pravda,
+
+17
+00:01:52,640 --> 00:01:59,940
+ Protože 2017 až 2019, než přišel covid, jsme měli přebytky, snižovali jsme zadlužení a měli jsme nejlepší výsledky v historii.
+
+18
+00:01:59,940 --> 00:02:09,500
+ No já vlastně nemám, co bych dodal k té druhé části, to je skutečně tak, že do nástupu covidu v těch časech,
+
+19
+00:02:09,500 --> 00:02:18,200
+ kdy české ekonomice velmi pomáhal kurzový závazek, měnová politika, podpůr na centrální banky, tak se ekonomice dařilo hodně
+
+20
+00:02:18,200 --> 00:02:27,980
+ a bylo to vidět i na veřejných rozpočtech, nicméně nastal tam ostrý střih, řekněme, s nástupem covidu
+
+21
+00:02:27,980 --> 00:02:35,740
+ a od času covidu se tak jako klopotně, horko těžko snažíme dostat na zpátek k něčemu udržitelnějšímu
+
+22
+00:02:35,740 --> 00:02:47,180
+ a říkám, je tam znatelný posun k lepším číslům, konec konců, pokud skončíme leto se schodkem pod 2% HDP,
+
+23
+00:02:47,460 --> 00:02:55,920
+ tak budeme na tom lépe než řada zemí okolo nás, včetně Německá, což je to, co my zdůraznujeme neustále,
+
+24
+00:02:55,920 --> 00:02:59,860
+ ale neznamená to definitivní zdraví, neznamená to definitivní uzdravení.
+
+25
+00:02:59,860 --> 00:03:08,420
+ Takže o tom lhaní to já se bavím, protože politici většinou, to je taková jako klasická realita,
+
+26
+00:03:08,420 --> 00:03:15,380
+ u které se usmíváme. Politici většinou používají dost a dost intenzivně naše stanoviska,
+
+27
+00:03:15,380 --> 00:03:20,820
+ naše závěry, pokud jsou v opozici a nemají je rádi, pokud jsou ve vládě nebo míří do vlády.
+
+28
+00:03:21,520 --> 00:03:25,280
+ Když dojde k změně politické garnitury, tak se to pak přesně otočí.
+
+29
+00:03:25,280 --> 00:03:29,580
+ Takže to já beru s nadhledem, to je prostě součást toho, jak fungujeme.
+
+30
+00:03:29,780 --> 00:03:34,360
+ Tak ještě jeden výraz, který teď hodně zaznívá ve veřejném prostoru, rozpočtová paralýza.
+
+31
+00:03:34,360 --> 00:03:35,440
+ Jsme paralizovaní.
+
+32
+00:03:35,440 --> 00:03:41,840
+ Ne, já myslím, že nejde o paralýzu a nejde ani o to, co se objevilo ve veřejném prostoru
+
+33
+00:03:41,840 --> 00:03:45,600
+ v posledních dvou týdnech, vlastně v tom čase odvoleb.
+
+34
+00:03:45,600 --> 00:03:53,340
+ Tak to, my jsme věděli, že to téma rozpočtu bude zásadním tématem vládnutí
+
+35
+00:03:53,340 --> 00:04:00,800
+ v tom nastávajícím volebním období, tak jako konec konců bylo i důležité pro to vládnutí
+
+36
+00:04:00,800 --> 00:04:01,980
+ v minulém volebním období.
+
+37
+00:04:01,980 --> 00:04:06,980
+ Konec konců, my říkáme neustále, že v rozpočtu a v rozpočtové politice
+
+38
+00:04:06,980 --> 00:04:13,700
+ se všechny problémy, otázky, vládnutí více či méně a s nějakým spožděním
+
+39
+00:04:13,700 --> 00:04:15,320
+ nebo hned projeví. Tak to je.
+
+40
+00:04:15,320 --> 00:04:22,920
+ Takže já bych řekl, že nejde o paralýzu.
+
+41
+00:04:23,340 --> 00:04:28,640
+ Jde o něco jiného. To znamená, nejde o nedostatek peněz.
+
+42
+00:04:28,640 --> 00:04:31,320
+ Ne, že nám chybí peníze ve veřejných rozpočtech.
+
+43
+00:04:31,320 --> 00:04:35,680
+ Nám přebývají výdaje. My máme řadu výdajů, které se nevejdou
+
+44
+00:04:35,680 --> 00:04:38,980
+ do rozpočtových limitů, které jsou dány zákonem.
+
+45
+00:04:38,980 --> 00:04:44,280
+ Schodokolnosti tedy zákonem, který byl přijímán ještě v přísnější verzi
+
+46
+00:04:44,280 --> 00:04:47,300
+ v době, kdy pan Babiš byl ministr financí.
+
+47
+00:04:47,300 --> 00:04:51,260
+ To jenom připomínám. Takže nám přetekají výdaje přes to,
+
+48
+00:04:51,260 --> 00:04:54,360
+ co si můžeme dovolit podle rozpočtových pravidel.
+
+49
+00:04:54,360 --> 00:04:56,900
+ Podle toho, na co stačí veřejné příjmy
+
+50
+00:04:56,900 --> 00:05:02,020
+ a na co stačí maximální povolený deficit,
+
+51
+00:05:02,020 --> 00:05:06,220
+ který zákon o pravidlech rozpočtové odpovědnosti připouští.
+
+52
+00:05:06,220 --> 00:05:08,440
+ Takže to je ta potíž.
+
+53
+00:05:08,440 --> 00:05:12,580
+ Jste tu narazil na taky tu potíž,
+
+54
+00:05:12,580 --> 00:05:15,400
+ že prostě řešíme rozpočet v momentě voleb.
+
+55
+00:05:15,400 --> 00:05:20,620
+ To znamená podzimní termín voleb, kdy si vlastně dvě vlády předávají.
+
+56
+00:05:20,620 --> 00:05:21,040
+ Je to problém.
+
+57
+00:05:21,040 --> 00:05:24,560
+ Velký problém. To je v čem konkrétně? Jak se to přesně promítá?
+
+58
+00:05:24,560 --> 00:05:26,940
+ Je to počtvrté, co to zažíváme.
+
+59
+00:05:26,940 --> 00:05:30,120
+ A zdá se, že s každými volebami je ten problém větší a větší,
+
+60
+00:05:30,120 --> 00:05:34,200
+ protože ty politické příkopy jsou hlubší.
+
+61
+00:05:35,640 --> 00:05:39,820
+ To válčení politické je jako nemilosrdnější a nekompromisnější.
+
+62
+00:05:39,820 --> 00:05:45,180
+ A tak, jak to známe z celého světa, čím větší je politická válka,
+
+63
+00:05:45,180 --> 00:05:47,200
+ tím horší je stav veřejných rozpočtů.
+
+64
+00:05:47,200 --> 00:05:49,260
+ To téměř můžete říct jako korelaci.
+
+65
+00:05:49,260 --> 00:05:51,440
+ Téměř stoprocentně platí.
+
+66
+00:05:51,440 --> 00:05:55,660
+ Ať už se budete dívat na Francii, na Španělsko, na Velkou Británii,
+
+67
+00:05:55,660 --> 00:05:56,860
+ na Spojené státy.
+
+68
+00:05:56,860 --> 00:05:59,620
+ To je úplně univerzální pravda ve vyspělém světě.
+
+69
+00:05:59,960 --> 00:06:06,940
+ A tím pádem se i to téma rozpočtu stává větším a větším kamenem úrazu
+
+70
+00:06:06,940 --> 00:06:10,840
+ při odchodu jedné vlády příchodu druhé sestavování vlád.
+
+71
+00:06:10,840 --> 00:06:13,320
+ Takže to prostě tak je.
+
+72
+00:06:13,320 --> 00:06:18,640
+ Jenom je to letos ještě víc vyhroceno tím,
+
+73
+00:06:18,640 --> 00:06:28,740
+ že máme vládu, která odchází a která měla nějakou představu o fiskální politice
+
+74
+00:06:28,740 --> 00:06:32,180
+ a vypadá to, že asi přichází nějaká jiná vláda,
+
+75
+00:06:32,180 --> 00:06:34,160
+ která má tu představu jinou.
+
+76
+00:06:34,160 --> 00:06:37,460
+ A to pak má vliv na řadu technických věcí.
+
+77
+00:06:37,460 --> 00:06:41,980
+ Lhuty pro sestavování rozpočtu jsou minimální a dané.
+
+78
+00:06:41,980 --> 00:06:45,940
+ Například řadě nových poslanců, kteří jsou teďka ve sněmovně,
+
+79
+00:06:45,940 --> 00:06:50,120
+ třeba jenom řeknu, že státní rozpočet nelze schvalovat v tom zrychleném režimu.
+
+80
+00:06:50,120 --> 00:06:51,920
+ Nelze ho schvalovat v té tzv. 90.
+
+81
+00:06:51,920 --> 00:06:54,260
+ Se musí projít plnohodnotným schvalováním
+
+82
+00:06:54,260 --> 00:06:58,580
+ a tam jsou minimální lhuty na projednání ve výborech,
+
+83
+00:06:58,580 --> 00:07:02,480
+ na ten roztyl mezi prvním a třetím čtením a tak dál.
+
+84
+00:07:02,480 --> 00:07:06,440
+ A v každém případě nám to vychází tak,
+
+85
+00:07:06,440 --> 00:07:08,680
+ že i kdyby kdokoliv dělal cokoliv,
+
+86
+00:07:08,680 --> 00:07:11,640
+ tak se téměř nelze vyhnout rozpočtovému provizoriu.
+
+87
+00:07:11,640 --> 00:07:15,900
+ A ta volba, kterou bude mít ta nastupující vláda je,
+
+88
+00:07:15,900 --> 00:07:19,220
+ jestli to rozpočtové provizorium chce spíše kratší,
+
+89
+00:07:19,220 --> 00:07:21,460
+ anebo ho chce spíše delší.
+
+90
+00:07:21,460 --> 00:07:26,220
+ Jestli ho chce spíše kratší, tak spíš bude vycházet z těch návrhů,
+
+91
+00:07:26,220 --> 00:07:29,000
+ které už jsou na stole, případně upravovat,
+
+92
+00:07:29,000 --> 00:07:35,100
+ anebo bude chtít jako výraznější, hlubší změnu,
+
+93
+00:07:35,100 --> 00:07:38,580
+ ale pak to rozpočtové provizorium bude delší.
+
+94
+00:07:38,580 --> 00:07:42,260
+ A tady připomínám jedno kouzlo rozpočtového provizoria,
+
+95
+00:07:42,260 --> 00:07:44,000
+ jenom ať to vaši diváci vědí.
+
+96
+00:07:44,000 --> 00:07:49,040
+ To rozpočtové provizorium je menší problém pro vládu,
+
+97
+00:07:49,040 --> 00:07:52,360
+ která přichází a chce snižovat schodky, a chce snižovat výdaje.
+
+98
+00:07:52,360 --> 00:07:57,160
+ Protože to rozpočtové provizorium je postavené na tom rozpočtu,
+
+99
+00:07:57,160 --> 00:07:58,660
+ který poslední byl schválen.
+
+100
+00:07:58,660 --> 00:08:02,200
+ Rozpočtové provizorium nebo delší rozpočtové provizorium
+
+101
+00:08:02,200 --> 00:08:05,840
+ je větší problém pro toho, kdo přichází a chce zvyšovat schodky
+
+102
+00:08:05,840 --> 00:08:06,800
+ nebo zvyšovat výdaje.
+
+103
+00:08:07,060 --> 00:08:12,300
+ Protože pak znovu je omezen tím, co je ten poslední schválený rozpočet,
+
+104
+00:08:12,300 --> 00:08:14,780
+ což v tuto chvíli je rozpočet na rok 2025.
+
+105
+00:08:14,780 --> 00:08:18,400
+ Vy jste mluvil o těch válkách, tak my teď sledujeme dnes konkrétně,
+
+106
+00:08:18,400 --> 00:08:22,440
+ že tedy ta odcházející vláda nechce poslat ten návrh rozpočtu do sněmovny,
+
+107
+00:08:22,440 --> 00:08:25,540
+ říká, nemá to cenu, stejně jsou všichni proti.
+
+108
+00:08:25,740 --> 00:08:32,240
+ A zase ta vláda, která zřejmě má nastoupit, tedy konkrétně vítěz voleb hnutí,
+
+109
+00:08:32,240 --> 00:08:36,800
+ ano, říká, že to je nezodpovědný krok, velmi to kritizuje.
+
+110
+00:08:36,800 --> 00:08:41,480
+ Stejně tak, ale někteří bývalí ministři financí, typu i Miroslav Kalousek,
+
+111
+00:08:41,480 --> 00:08:44,920
+ který právě psal vážená vládo Petra Fialy,
+
+112
+00:08:44,980 --> 00:08:47,520
+ když už nechceš poslat nové sněmovně svůj návrh rozpočtu,
+
+113
+00:08:47,520 --> 00:08:51,620
+ tak dej aspoň představitelům budoucí vlády k dispozici aparát ministerstva financí,
+
+114
+00:08:51,620 --> 00:08:55,120
+ ať mohou pracovat na tom svém, není čas na klukoviny.
+
+115
+00:08:55,120 --> 00:08:59,140
+ Nebudu se ptát, jestli to taky považujete za klukovinu,
+
+116
+00:08:59,140 --> 00:09:03,220
+ budu se ptát, jestli to považujete za ten zásadní problém, který teď nás čeká.
+
+117
+00:09:03,220 --> 00:09:05,060
+ Je to v každém případě bezprecedentní.
+
+118
+00:09:05,060 --> 00:09:10,440
+ My takovouhle situaci neznáme, že by sněmovna, nová sněmovna byla ustavena
+
+119
+00:09:10,440 --> 00:09:14,480
+ a neměla žádný návrh rozpočtu, který má před sebou.
+
+120
+00:09:14,480 --> 00:09:19,660
+ A je to přesně ta oblast, ta šedá zóna, která se občas objeví,
+
+121
+00:09:19,660 --> 00:09:25,800
+ když síla toho politického konfliktu to dostane do oblastí,
+
+122
+00:09:25,800 --> 00:09:28,500
+ se kterými jako zákonodárce dřív nepočítal.
+
+123
+00:09:28,500 --> 00:09:35,000
+ To zažíváte při jednání sněmovny, zažíváte to při jmenování ministrů.
+
+124
+00:09:35,000 --> 00:09:39,040
+ Někdy je něco daleko mimo to, s čím se asi počítalo,
+
+125
+00:09:39,380 --> 00:09:41,060
+ že vlastně vůbec může nastat.
+
+126
+00:09:41,060 --> 00:09:43,760
+ Není na to žádný foršrift, žádný předpis.
+
+127
+00:09:43,760 --> 00:09:50,440
+ Neexistuje asi podle našeho čtení žádný zákon,
+
+128
+00:09:50,440 --> 00:09:52,720
+ který by mohl donutit tu odcházející vládu,
+
+129
+00:09:52,720 --> 00:09:55,100
+ aby ten rozpočet poslala do sněmovny.
+
+130
+00:09:55,100 --> 00:09:59,020
+ Čili já bych řekl, když to rozdělím na dvě části,
+
+131
+00:09:59,020 --> 00:10:03,540
+ formální a věcnou, tak formálně je to opravdu bezprecedentní a zvláštní.
+
+132
+00:10:04,340 --> 00:10:10,320
+ Věcně zase jsem schopen pochopit, že v okamžiku,
+
+133
+00:10:10,320 --> 00:10:14,000
+ kdy jsou absolutně diametrálně odlišné představy o tom,
+
+134
+00:10:14,000 --> 00:10:16,000
+ jak ten rozpočet má vlastně vypadat,
+
+135
+00:10:16,000 --> 00:10:20,400
+ tak se třeba té odcházející vládě s nás říká,
+
+136
+00:10:20,400 --> 00:10:24,260
+ proč to chcete, když to stejně chcete celé předělat.
+
+137
+00:10:24,260 --> 00:10:27,780
+ Ale to je ta politická část, ten spor, který se teď povede
+
+138
+00:10:27,780 --> 00:10:32,540
+ a který ve finále je sporem o ten čas a o tu délku toho provizoria.
+
+139
+00:10:32,540 --> 00:10:35,200
+ Ta podstatná věc pro nás je úplně jiná.
+
+140
+00:10:35,200 --> 00:10:39,180
+ Ta podstatná věc pro nás je, jestli se budou nebo nebudou
+
+141
+00:10:39,180 --> 00:10:42,460
+ dodržovat nadále pravidla rozpočtové odpovědnosti,
+
+142
+00:10:42,460 --> 00:10:45,300
+ jestli bude nebo nebude vůle.
+
+143
+00:10:46,400 --> 00:10:52,980
+ Zákon o pravidle rozpočtové odpovědnosti není ústavní zákon.
+
+144
+00:10:52,980 --> 00:10:55,700
+ Nemá tu sílu ústavního zákona, jako měla například
+
+145
+00:10:55,700 --> 00:11:02,620
+ dluhová brzda v Německu, čili pokud jakákoliv politická elita
+
+146
+00:11:02,620 --> 00:11:06,760
+ nechce podle těch pravidel fungovat, nechce podle nich rozpočtovat
+
+147
+00:11:06,760 --> 00:11:10,040
+ a nechce podle nich vládnout, tak si myslím, že je fér,
+
+148
+00:11:10,040 --> 00:11:14,900
+ když to je řečeno, oznámeno, sděleno, když se o tom vede politická diskuze
+
+149
+00:11:14,900 --> 00:11:18,480
+ a když to ve finále projde prostě klasickým politickým procesem,
+
+150
+00:11:18,480 --> 00:11:21,720
+ to znamená nějakou úpravou zákona.
+
+151
+00:11:21,720 --> 00:11:25,120
+ A teď já jsem ten poslední, který by to chtěl.
+
+152
+00:11:25,120 --> 00:11:29,840
+ Já jsem zástupce instituce, která je hlídacím psem těch pravidel
+
+153
+00:11:29,840 --> 00:11:34,400
+ a já říkám, že to, co bychom si měli vzít třeba z toho,
+
+154
+00:11:34,400 --> 00:11:37,840
+ z celé té debaty o přípravě rozpočtu na rok 26,
+
+155
+00:11:37,840 --> 00:11:41,040
+ ale i přípravě rozpočtu na ta léta předchozí,
+
+156
+00:11:41,040 --> 00:11:44,040
+ je pravý opak toho, co slyším od politiků.
+
+157
+00:11:44,400 --> 00:11:47,580
+ Já si myslím, že závěrem toho by mělo být,
+
+158
+00:11:47,580 --> 00:11:51,840
+ že o to důsledněji budeme dbát na respektování pravidel
+
+159
+00:11:51,840 --> 00:11:54,900
+ řádného rozpočtování a řádného zestavování rozpočtu
+
+160
+00:11:54,900 --> 00:11:59,920
+ a o to důsledněji a pečlivěji budeme ta pravidla chtít vymáhat a respektovat.
+
+161
+00:11:59,920 --> 00:12:07,800
+ Pro mě není výsledkem toho, že je takovýhle speciální stav sestavování rozpočtu to,
+
+162
+00:12:07,800 --> 00:12:10,140
+ že prostě vypnu pravidla nebo je změkčím.
+
+163
+00:12:10,140 --> 00:12:14,940
+ Naopak, já pleduji za to, abychom je dodržovali a respektovali.
+
+164
+00:12:14,940 --> 00:12:18,240
+ Vy jste naznačil, že teď slyšíme od hnutí,
+
+165
+00:12:18,240 --> 00:12:22,180
+ že ten zákon o rozpočtové odpovědnosti byla schválnost,
+
+166
+00:12:22,180 --> 00:12:29,920
+ že opozice, jak si to udělala schválně, tak přísne 1,75% strukturalního salda.
+
+167
+00:12:29,920 --> 00:12:33,260
+ Ale mě vlastně zajímá ten důsledek toho,
+
+168
+00:12:33,260 --> 00:12:36,900
+ aby si třeba lidé u obrazovky dokázali představit,
+
+169
+00:12:36,900 --> 00:12:41,420
+ co takové rozvolnění bude reálně pro nás do budoucna znamenat,
+
+170
+00:12:41,420 --> 00:12:44,460
+ jak dlouho se z něj budeme vzpamatovávat, co se může stát.
+
+171
+00:12:44,460 --> 00:12:47,220
+ No, nejdřív reakce na tu první část.
+
+172
+00:12:47,220 --> 00:12:51,500
+ My jsme k tomuhle vždycky velice citliví
+
+173
+00:12:51,500 --> 00:12:57,940
+ a proto musím říct, že jsme velmi bedlivě sledovali debatu o konsolidační balíčku.
+
+174
+00:12:58,660 --> 00:13:03,240
+ Součástí konsolidačního balíčku byla právě i ta dráha
+
+175
+00:13:03,240 --> 00:13:08,740
+ navracející veřejné rozpočty zpět do stavu úplného zdraví do roku 2028.
+
+176
+00:13:08,740 --> 00:13:12,260
+ A říkám zde autoritativně a úplně jasně,
+
+177
+00:13:12,260 --> 00:13:18,180
+ že přesto, že se vedly ve sněmovně nekonečné zákupové války o konsolidační balíček,
+
+178
+00:13:18,180 --> 00:13:21,240
+ což je součást politického provozu a já to chápu,
+
+179
+00:13:21,240 --> 00:13:26,260
+ bylo přes 70 pozměňovacích návrhů ke konsolidačnímu balíčku.
+
+180
+00:13:26,840 --> 00:13:32,000
+ Ani jeden se netýkal tohoto pravidla uzdravování veřejných financí.
+
+181
+00:13:32,000 --> 00:13:35,920
+ Ani jeden. Nikdo k němu neměl žádný pozměňovák.
+
+182
+00:13:35,920 --> 00:13:38,840
+ Nikdo ho nechtěl změnit. Nikdo ho nechtěl upravit.
+
+183
+00:13:38,840 --> 00:13:40,320
+ Nikdo ho nechtěl změkčovat.
+
+184
+00:13:40,860 --> 00:13:46,180
+ My jsme to v tu chvíli brali tak, že je to nějaké obecné sdělení celé politické elity,
+
+185
+00:13:46,180 --> 00:13:53,940
+ že tohle pravidlo vlastně berou za své a že jakákoliv vláda, která bude vládnout po dalších volbách,
+
+186
+00:13:53,940 --> 00:13:55,200
+ ho vlastně bude chtít respektovat.
+
+187
+00:13:55,320 --> 00:13:57,060
+ To bylo to, co jsme si z toho vzali my.
+
+188
+00:13:57,060 --> 00:14:06,040
+ Takže pokud někdo teď mluví o tom, že je to pas, tak buď nečetl ten návrh okamžiku, když se schvaloval,
+
+189
+00:14:06,040 --> 00:14:07,840
+ anebo ho to napadlo až teď.
+
+190
+00:14:08,840 --> 00:14:12,100
+ No a teď, pokud ho to teď napadlo a pokud do toho bude chtít sahat,
+
+191
+00:14:12,100 --> 00:14:14,640
+ to se dostáváme k té druhé části, to je mojí otázka.
+
+192
+00:14:14,640 --> 00:14:21,400
+ Tak je to za nás jako nešťastné, ale víceméně jednoduché.
+
+193
+00:14:21,400 --> 00:14:28,180
+ My i teď jsme v situaci, kdy ten náš strukturální schodek je zhruba 2% HDP.
+
+194
+00:14:28,180 --> 00:14:35,580
+ To zdraví veřejných financí říká, nebo to je definováno tak, že by měl být asi do 1% HDP.
+
+195
+00:14:36,220 --> 00:14:42,400
+ To znamená, že my bychom potřebovali spíš tak ještě 70-80 miliard korun konsolidovat.
+
+196
+00:14:42,400 --> 00:14:47,560
+ Ať už získat na příjmech nebo zkrátit na výdajích.
+
+197
+00:14:47,560 --> 00:14:53,880
+ Pokud půjdeme opačným směrem, to znamená od konsolidace směrem k rozvolňování fiskálních pravidel
+
+198
+00:14:53,880 --> 00:14:59,420
+ a fiskální expanzi, tak to znamená, že se od těch zdravých veřejných financí
+
+199
+00:14:59,420 --> 00:15:05,960
+ budeme dál vzdalovat a jakákoliv možnost se vrátit zpět bude v příštích letech
+
+200
+00:15:05,960 --> 00:15:11,980
+ o to komplikovanější, o to bolestnější, o to nákladnější a o to víc bude znamenat
+
+201
+00:15:11,980 --> 00:15:15,860
+ nějakých zásahů do života občanů.
+
+202
+00:15:15,860 --> 00:15:23,500
+ Takže znovu říkám, já vidím ten problém, nebo my jako rozpočtová rada vidíme ten problém jinak.
+
+203
+00:15:23,500 --> 00:15:27,900
+ Budeme to velmi detailně komentovat v našem čtvrtečním stanovisku, které tady avizuju.
+
+204
+00:15:27,900 --> 00:15:29,680
+ My vidíme ten problém jinde.
+
+205
+00:15:29,680 --> 00:15:34,200
+ S tím, jak rostou mandatorní výdaje, jejich automatická valorizace,
+
+206
+00:15:34,200 --> 00:15:37,680
+ což tady říkáme dlouho, s tím, že tato vláda za sebou nechává
+
+207
+00:15:37,680 --> 00:15:43,220
+ kromě ne jednu už výdajovou položku automaticky valorizovanou,
+
+208
+00:15:43,220 --> 00:15:45,840
+ ale celé čtyři, už nejenom penze,
+
+209
+00:15:45,840 --> 00:15:50,800
+ ale i školství, i zdravotnictví, i obranu,
+
+210
+00:15:50,800 --> 00:15:55,360
+ tak je jakékoliv sestavování rozpočtu komplikovanější a komplikovanější.
+
+211
+00:15:55,360 --> 00:15:58,540
+ Pokud k ním, těm existujícím mandatorním výdajům,
+
+212
+00:15:58,540 --> 00:16:02,460
+ se kterými nemůžete při tom sestavování více méně nic dělat bez změny zákona
+
+213
+00:16:02,460 --> 00:16:05,080
+ a zároveň s tím ani nikdo nechce nic dělat,
+
+214
+00:16:05,080 --> 00:16:08,080
+ protože všichni v těch klíčových výdajových kapitolách,
+
+215
+00:16:08,080 --> 00:16:11,680
+ jako říkají, že tam chtějí udržet ty valorizace, případně tam přidat.
+
+216
+00:16:11,960 --> 00:16:17,320
+ A pokud k tomu všemu přidáváte další velmi nákladné prioryty,
+
+217
+00:16:17,320 --> 00:16:22,640
+ jako je obrana, jako je budování dukován, nějaká energetická bezpečnost,
+
+218
+00:16:22,640 --> 00:16:27,480
+ tak ten systém neumožňuje financovat takovéhle výdaje
+
+219
+00:16:27,480 --> 00:16:33,300
+ buď bez zvyšování příjmů, daní, anebo bez zvyšování deficitu,
+
+220
+00:16:33,300 --> 00:16:38,320
+ ale to je prostě téměř taková trojčenika, kterou každý chápe.
+
+221
+00:16:38,320 --> 00:16:41,080
+ Já jsem v předvolební debatě měl pocit,
+
+222
+00:16:41,220 --> 00:16:42,960
+ že to dokonce chápou i voliči.
+
+223
+00:16:42,960 --> 00:16:46,620
+ Já si dokonce myslím, že voliči jsou mnohem finančně konzervativnější
+
+224
+00:16:46,620 --> 00:16:48,140
+ než jejich volená politická elita.
+
+225
+00:16:48,140 --> 00:16:51,660
+ Zdálo se mi v předvolebních debatách, že to nechápe ta politická elita.
+
+226
+00:16:51,660 --> 00:16:55,700
+ Já jsem se právě dívala do programu a různých vyjádření
+
+227
+00:16:55,700 --> 00:16:58,480
+ politických stran a politiků napříč spektrem,
+
+228
+00:16:58,480 --> 00:17:00,980
+ co tam tedy mají k tomu tak zvyšování daní,
+
+229
+00:17:00,980 --> 00:17:04,280
+ to tam skoro nikdo nemá, asi by to tam ani nikdo nečekal,
+
+230
+00:17:04,280 --> 00:17:07,980
+ ale když jsem se dívala na ty výdaje, tak se tam mluví třeba o
+
+231
+00:17:07,980 --> 00:17:12,100
+ škrtech dotací na obnovitelné zdroje, nevládní neziskové organizace,
+
+232
+00:17:12,100 --> 00:17:14,660
+ sociální dávky inkluze ve školství,
+
+233
+00:17:14,660 --> 00:17:19,120
+ prodej nepotřebného, nestrategického majetku,
+
+234
+00:17:19,120 --> 00:17:21,840
+ šedá ekonomika se tam často zmiňuje,
+
+235
+00:17:21,840 --> 00:17:25,600
+ nebo škrtání nepotřebných státních zaměstnanců se tam zmiňuje.
+
+236
+00:17:25,600 --> 00:17:34,120
+ Všechno je cesta, jenom je otázka těch proporcí.
+
+237
+00:17:34,120 --> 00:17:38,380
+ Já se obávám, a ty debaty jsem zažil v minulosti opakovaně,
+
+238
+00:17:38,380 --> 00:17:46,700
+ že existuje velký nesoulad v tom, co si někteří politici představují,
+
+239
+00:17:46,700 --> 00:17:50,480
+ že se ušetří a tím, co na druhou stranu říkají, že se vydá a utratí.
+
+240
+00:17:50,480 --> 00:17:54,380
+ Ty proporce nesedí a ty proporce se pak samozřejmě
+
+241
+00:17:54,380 --> 00:17:58,780
+ automaticky projevují v okamžiku sestavování rozpočtu jakéhokoliv,
+
+242
+00:17:58,780 --> 00:18:02,380
+ protože ten rozpočet je hodina pravdy, kde musíte tohle všechno odhodit
+
+243
+00:18:02,380 --> 00:18:06,480
+ a začít sčítat ty buňky v té Excelovské tabulce.
+
+244
+00:18:06,480 --> 00:18:08,020
+ A ty vám buď výjdou nebo nevýjdou.
+
+245
+00:18:08,020 --> 00:18:13,460
+ A my víme, že ten rozpočet v zásadě umožňuje
+
+246
+00:18:13,460 --> 00:18:20,220
+ financovat tak maximálně to, co ze zákona má.
+
+247
+00:18:23,160 --> 00:18:27,620
+ s některými výjimkami financovat i část nových prioryt,
+
+248
+00:18:27,620 --> 00:18:32,620
+ ale v žádném případě neumožňuje financovat všechny předvolební sliby,
+
+249
+00:18:32,620 --> 00:18:34,860
+ které jsme slyšeli v té předvolební kampaní.
+
+250
+00:18:34,860 --> 00:18:36,280
+ A to my víme.
+
+251
+00:18:36,280 --> 00:18:37,660
+ A dokonce já bych řekl,
+
+252
+00:18:37,660 --> 00:18:40,980
+ že český člověk je kalkulující,
+
+253
+00:18:40,980 --> 00:18:45,240
+ umí počítat s kalkulačkou,
+
+254
+00:18:45,240 --> 00:18:49,940
+ prostě ví, že se svět nebo náš politický svět řídí přes peníze,
+
+255
+00:18:50,080 --> 00:18:55,440
+ chápe to a říkám, je mnohem konzervativnější než řada jeho politiků.
+
+256
+00:18:55,440 --> 00:18:59,820
+ Takže já bych v tomhle spolehal na lidi, že oni tohle jako chápou.
+
+257
+00:19:00,540 --> 00:19:05,860
+ Nicméně prostě ten okamžik, ta hodina pravdy opravdu přijde,
+
+258
+00:19:05,860 --> 00:19:09,880
+ až s tím, když se začne sestavovat nějaký rozpočet,
+
+259
+00:19:09,880 --> 00:19:12,040
+ který ta nová politická elita bude chtít.
+
+260
+00:19:12,040 --> 00:19:15,260
+ A my do něj určitě budeme dávat své komentáře,
+
+261
+00:19:15,260 --> 00:19:18,600
+ tak, jako jsme je dávali vždy v minulosti.
+
+262
+00:19:18,600 --> 00:19:21,900
+ A samozřejmě budeme i volené politické elitě připomínat,
+
+263
+00:19:22,160 --> 00:19:26,520
+ kdy třeba vítě zvoleb šel do toho volebního klání
+
+264
+00:19:26,520 --> 00:19:29,680
+ s explicitně napsaným předvolebním závazkem,
+
+265
+00:19:29,680 --> 00:19:32,460
+ že bude snižovat deficit veřejných rozpočtů
+
+266
+00:19:32,460 --> 00:19:35,120
+ každý rok zhruba o půl procentního bodu,
+
+267
+00:19:35,120 --> 00:19:37,960
+ což by s chodou okolností, když to nasčítáte,
+
+268
+00:19:37,960 --> 00:19:41,240
+ odečítáme od té mínus dvojky na konci volebního období,
+
+269
+00:19:41,240 --> 00:19:43,900
+ znamenalo vyrovnané veřejné rozpočty.
+
+270
+00:19:43,900 --> 00:19:47,880
+ Tak my si tohle všechno musíme sledovat,
+
+271
+00:19:47,880 --> 00:19:49,500
+ politický provoz, sledujeme to
+
+272
+00:19:49,500 --> 00:19:53,380
+ a budeme jakékoliv politické elitě připomínat,
+
+273
+00:19:53,380 --> 00:19:56,740
+ když se nechová v souhladu s těmi pravidly,
+
+274
+00:19:56,740 --> 00:19:58,680
+ tak, jako jsme to připomínali téhle
+
+275
+00:19:58,680 --> 00:20:02,020
+ a tak, jako říkáme i téhle politické elitě,
+
+276
+00:20:02,020 --> 00:20:04,880
+ že způsob, jakým byly se staveny některé položky
+
+277
+00:20:04,880 --> 00:20:06,920
+ toho rozpočtu na rok 2026,
+
+278
+00:20:06,920 --> 00:20:11,640
+ to jsou metody rozpočtování,
+
+279
+00:20:11,640 --> 00:20:13,200
+ které nepovažujeme za korektní.
+
+280
+00:20:13,340 --> 00:20:15,180
+ Ať už fakt, který jsme říkali,
+
+281
+00:20:15,180 --> 00:20:16,860
+ už u toho prvního návrhu,
+
+282
+00:20:16,860 --> 00:20:20,240
+ že část těch výdajů,
+
+283
+00:20:20,240 --> 00:20:22,260
+ které jsou definovány jako výdaje na obranu,
+
+284
+00:20:22,260 --> 00:20:24,460
+ které by měly mít jako ten speciální příznak,
+
+285
+00:20:24,460 --> 00:20:26,980
+ kaky barva, dejme tomu,
+
+286
+00:20:26,980 --> 00:20:29,400
+ jsou alokovány v ministerstvu dopravy
+
+287
+00:20:29,400 --> 00:20:31,140
+ a my stěží umíme
+
+288
+00:20:31,140 --> 00:20:34,280
+ jakýmkoliv racionálním způsobem odůvodnit,
+
+289
+00:20:34,280 --> 00:20:35,820
+ proč prostě ze 100 milionů
+
+290
+00:20:35,820 --> 00:20:37,040
+ nebo zhruba 100 milionů
+
+291
+00:20:37,040 --> 00:20:39,340
+ v rezortu dopravy v jednom roce
+
+292
+00:20:39,340 --> 00:20:40,740
+ to najednou skáče
+
+293
+00:20:40,740 --> 00:20:44,260
+ na 20 miliard v návrhu rozpočtu na rok 2026.
+
+294
+00:20:44,260 --> 00:20:47,360
+ Proč najednou je to 20 miliard,
+
+295
+00:20:47,360 --> 00:20:49,000
+ které by měly být odůvodnitelné
+
+296
+00:20:49,000 --> 00:20:51,660
+ jako náklady na zvýšení naší obrany,
+
+297
+00:20:51,660 --> 00:20:52,420
+ schopnosti tím,
+
+298
+00:20:52,520 --> 00:20:55,860
+ tím, že budeme zvyšovat
+
+299
+00:20:55,860 --> 00:20:58,360
+ prostě výdaje na stavu dálnic.
+
+300
+00:20:58,360 --> 00:21:00,160
+ Když to nebudu karikovat,
+
+301
+00:21:00,160 --> 00:21:02,340
+ nebudu říkat jako ježdění naše zbrojení,
+
+302
+00:21:02,340 --> 00:21:03,960
+ tak je to rozhodně něco,
+
+303
+00:21:03,960 --> 00:21:06,620
+ s čím máme jako velký problém od počátku
+
+304
+00:21:06,620 --> 00:21:08,440
+ a myslíme si,
+
+305
+00:21:08,440 --> 00:21:10,540
+ že tady to zavání
+
+306
+00:21:10,540 --> 00:21:12,760
+ jistým zneužíváním té výjimky,
+
+307
+00:21:12,760 --> 00:21:14,120
+ kterou my jsme vzali na vědomí
+
+308
+00:21:14,120 --> 00:21:16,560
+ a to je výjimka v rozpočtových pravidlech,
+
+309
+00:21:16,660 --> 00:21:18,160
+ která umožňuje financovat výdaje
+
+310
+00:21:18,160 --> 00:21:19,880
+ na obranu na 2% HDP
+
+311
+00:21:19,880 --> 00:21:21,200
+ nad ten výdajový limit,
+
+312
+00:21:21,200 --> 00:21:22,220
+ nad ten výdajový strop,
+
+313
+00:21:22,220 --> 00:21:24,460
+ ale pokud by mělo docházet k tomu,
+
+314
+00:21:24,460 --> 00:21:26,140
+ že ta výjimka bude zneužívána
+
+315
+00:21:26,140 --> 00:21:29,500
+ na to, aby se navyšovaly výdaje
+
+316
+00:21:29,500 --> 00:21:30,440
+ v jiných kapitolách,
+
+317
+00:21:30,440 --> 00:21:31,920
+ které s obranou nesouvisí,
+
+318
+00:21:31,920 --> 00:21:33,180
+ no tak je to přesně to,
+
+319
+00:21:33,180 --> 00:21:34,180
+ k čemu nemělo dojít
+
+320
+00:21:34,180 --> 00:21:36,720
+ a bude to přesně naplnění toho rizika,
+
+321
+00:21:36,720 --> 00:21:37,700
+ že v okamžiku,
+
+322
+00:21:37,700 --> 00:21:38,740
+ kdy vy tohoříte výjimku,
+
+323
+00:21:38,740 --> 00:21:40,120
+ tak se zneužijete.
+
+324
+00:21:40,120 --> 00:21:40,800
+ To je první bod.
+
+325
+00:21:40,800 --> 00:21:41,480
+ Další bod.
+
+326
+00:21:46,660 --> 00:21:47,700
+ pro rozpočtové prognózy
+
+327
+00:21:47,700 --> 00:21:48,460
+ v letošním roce,
+
+328
+00:21:48,460 --> 00:21:49,640
+ předtím, než ten návrh
+
+329
+00:21:49,640 --> 00:21:51,100
+ se dostal do poslanecké sněmovny.
+
+330
+00:21:51,100 --> 00:21:52,300
+ To je evidentní chyba
+
+331
+00:21:52,300 --> 00:21:53,660
+ pro hřešek proti pravidlům.
+
+332
+00:21:53,660 --> 00:21:54,780
+ To, že v tuto chvíli
+
+333
+00:21:54,780 --> 00:21:55,920
+ se tady bavíme,
+
+334
+00:21:55,920 --> 00:21:56,880
+ máme kolikátého,
+
+335
+00:21:56,880 --> 00:21:58,040
+ máme 14. října,
+
+336
+00:21:58,040 --> 00:21:59,460
+ jestli se dívám správně na hodinky,
+
+337
+00:21:59,460 --> 00:22:01,100
+ a není schválen
+
+338
+00:22:01,100 --> 00:22:02,740
+ rozpočet státního fondu
+
+339
+00:22:02,740 --> 00:22:03,820
+ dopravní infrastruktury
+
+340
+00:22:03,820 --> 00:22:05,580
+ je naprosté porušení zákona,
+
+341
+00:22:05,580 --> 00:22:07,840
+ protože rozpočet státního fondu
+
+342
+00:22:07,840 --> 00:22:08,840
+ dopravní infrastruktury
+
+343
+00:22:08,840 --> 00:22:10,220
+ má být schválen nejpozději
+
+344
+00:22:10,220 --> 00:22:11,200
+ do 30. září
+
+345
+00:22:11,200 --> 00:22:12,540
+ a má odcházet do sněmovny
+
+346
+00:22:12,540 --> 00:22:14,000
+ přesně ve stejném okamžiku
+
+347
+00:22:14,000 --> 00:22:15,520
+ jako návrh státního rozpočtu.
+
+348
+00:22:15,520 --> 00:22:17,140
+ To všechno tam je.
+
+349
+00:22:17,140 --> 00:22:18,040
+ Ale znovu,
+
+350
+00:22:18,040 --> 00:22:19,400
+ tím výsledkem
+
+351
+00:22:19,400 --> 00:22:20,480
+ a tím závěrem,
+
+352
+00:22:20,480 --> 00:22:21,600
+ který my si z toho bereme,
+
+353
+00:22:21,600 --> 00:22:23,800
+ je nerozvolňování pravidel,
+
+354
+00:22:23,800 --> 00:22:25,960
+ naopak jejich důsledné
+
+355
+00:22:25,960 --> 00:22:27,240
+ a ještě důslednější
+
+356
+00:22:27,240 --> 00:22:27,980
+ dodržování.
+
+357
+00:22:27,980 --> 00:22:29,160
+ A na to my budeme apelovat.
+
+358
+00:22:29,160 --> 00:22:31,560
+ O vás se psalo jako o muži,
+
+359
+00:22:31,560 --> 00:22:33,300
+ kterého sice každý cituje,
+
+360
+00:22:33,300 --> 00:22:35,000
+ ale nikdo ho neposlouchá.
+
+361
+00:22:35,000 --> 00:22:36,400
+ Zajímá mě tedy,
+
+362
+00:22:36,500 --> 00:22:37,440
+ když to otočím po tom,
+
+363
+00:22:37,440 --> 00:22:38,280
+ co jste teď říkal,
+
+364
+00:22:38,280 --> 00:22:40,600
+ jestli je někdo z politiků,
+
+365
+00:22:40,600 --> 00:22:41,460
+ kdo vás poslouchá.
+
+366
+00:22:41,460 --> 00:22:42,420
+ Jestli máte ten pocit.
+
+367
+00:22:42,420 --> 00:22:43,780
+ Ale tak to,
+
+368
+00:22:43,780 --> 00:22:45,660
+ že ta naše stanoviska,
+
+369
+00:22:45,660 --> 00:22:46,440
+ naše závěry,
+
+370
+00:22:46,440 --> 00:22:47,380
+ naše zjištění,
+
+371
+00:22:47,380 --> 00:22:49,940
+ přestože jsme daleko nejmenší
+
+372
+00:22:49,940 --> 00:22:51,500
+ rozpočtová minikapitolka,
+
+373
+00:22:51,500 --> 00:22:52,320
+ jiná z pár,
+
+374
+00:22:52,320 --> 00:22:54,460
+ vlastně ovlivňují
+
+375
+00:22:54,460 --> 00:22:56,280
+ tu veřejnou debatu,
+
+376
+00:22:56,280 --> 00:22:57,460
+ mají na ní vliv.
+
+377
+00:22:57,460 --> 00:23:00,200
+ Za to já jsem jako pyšný
+
+378
+00:23:00,200 --> 00:23:00,920
+ a musím říct,
+
+379
+00:23:00,920 --> 00:23:01,980
+ že jsou věci,
+
+380
+00:23:01,980 --> 00:23:03,920
+ kde když jsme tlačili opakovaně,
+
+381
+00:23:04,580 --> 00:23:05,720
+ tak se opravdu změnili.
+
+382
+00:23:05,720 --> 00:23:07,940
+ My i v tom stanovisku ve čtvrtek
+
+383
+00:23:07,940 --> 00:23:08,500
+ budeme říkat,
+
+384
+00:23:08,500 --> 00:23:09,420
+ že jsme rádi,
+
+385
+00:23:09,420 --> 00:23:10,420
+ že už nedochází
+
+386
+00:23:10,420 --> 00:23:12,580
+ k opakování toho problému
+
+387
+00:23:12,580 --> 00:23:14,220
+ s rozpočtováním plateb
+
+388
+00:23:14,220 --> 00:23:15,600
+ na odnovitelné zdroje energie,
+
+389
+00:23:15,600 --> 00:23:16,920
+ jako se to dělo v minulosti.
+
+390
+00:23:16,920 --> 00:23:17,920
+ A ten tlak náš
+
+391
+00:23:17,920 --> 00:23:19,100
+ byl v tom systematicky
+
+392
+00:23:19,100 --> 00:23:19,720
+ a důsledný.
+
+393
+00:23:19,720 --> 00:23:21,040
+ Stejně tak jsme rádi,
+
+394
+00:23:21,040 --> 00:23:22,860
+ že nebude docházet
+
+395
+00:23:22,860 --> 00:23:24,620
+ k opakování toho problému
+
+396
+00:23:24,620 --> 00:23:26,340
+ při rozpočtování příjmu
+
+397
+00:23:26,340 --> 00:23:27,860
+ z prodeje emisních povolenek.
+
+398
+00:23:27,860 --> 00:23:28,860
+ Já bych řekl,
+
+399
+00:23:28,860 --> 00:23:29,920
+ že jediná instituce,
+
+400
+00:23:29,920 --> 00:23:30,840
+ která tlačila na to,
+
+401
+00:23:30,840 --> 00:23:31,760
+ aby se tenhle problém
+
+402
+00:23:31,760 --> 00:23:33,160
+ vyřešil tady systematicky,
+
+403
+00:23:33,160 --> 00:23:34,420
+ dohromady s výborem
+
+404
+00:23:34,420 --> 00:23:35,580
+ pro rozpočtové prognózy,
+
+405
+00:23:35,580 --> 00:23:36,860
+ dohromady pak
+
+406
+00:23:36,860 --> 00:23:38,500
+ s dalšími institucemi
+
+407
+00:23:38,500 --> 00:23:39,080
+ jsme byli my.
+
+408
+00:23:39,080 --> 00:23:39,960
+ A je to pryč.
+
+409
+00:23:39,960 --> 00:23:41,860
+ Ale samozřejmě to,
+
+410
+00:23:41,860 --> 00:23:44,020
+ že zmizí některé problémy,
+
+411
+00:23:44,020 --> 00:23:45,000
+ pro nás není
+
+412
+00:23:45,000 --> 00:23:46,140
+ jako alibi pro to,
+
+413
+00:23:46,140 --> 00:23:47,280
+ aby se objevili nové,
+
+414
+00:23:47,280 --> 00:23:49,260
+ případně nějaké nové větší.
+
+415
+00:23:49,260 --> 00:23:52,320
+ Prostě není to tak,
+
+416
+00:23:52,320 --> 00:23:54,120
+ jako že jdete po linoleu
+
+417
+00:23:54,120 --> 00:23:56,300
+ a když tam máte tu bouly,
+
+418
+00:23:56,300 --> 00:23:57,220
+ takže na ní šlápnete
+
+419
+00:23:57,220 --> 00:23:58,840
+ a ona se vám za chvilku objeví
+
+420
+00:23:58,840 --> 00:24:00,160
+ ještě větší
+
+421
+00:24:00,160 --> 00:24:02,480
+ o 10 metrů dál.
+
+422
+00:24:02,480 --> 00:24:04,620
+ Tak nemůže fungovat rozpočtování
+
+423
+00:24:04,620 --> 00:24:05,580
+ a my věříme,
+
+424
+00:24:05,580 --> 00:24:07,340
+ že politická elita
+
+425
+00:24:07,340 --> 00:24:08,300
+ napříč spektrem
+
+426
+00:24:08,300 --> 00:24:10,980
+ si toho bude ve finále vědomá,
+
+427
+00:24:10,980 --> 00:24:12,280
+ že bude ta pravidla respektovat.
+
+428
+00:24:12,280 --> 00:24:14,000
+ No a máte za ty roky nějaký odhad,
+
+429
+00:24:14,000 --> 00:24:15,820
+ co na politickou elitu
+
+430
+00:24:15,820 --> 00:24:17,440
+ a třeba konkrétně Andreje Babiše
+
+431
+00:24:17,440 --> 00:24:18,020
+ bude platit?
+
+432
+00:24:18,600 --> 00:24:20,420
+ Nebudu mluvit o konkrétních politicích,
+
+433
+00:24:20,420 --> 00:24:21,220
+ ale vím, co funguje
+
+434
+00:24:21,220 --> 00:24:22,120
+ na politickou elitu.
+
+435
+00:24:22,120 --> 00:24:23,700
+ Tlak voličů.
+
+436
+00:24:23,700 --> 00:24:25,180
+ Tlak voličů.
+
+437
+00:24:25,180 --> 00:24:27,900
+ A věřte tomu nebo ne,
+
+438
+00:24:27,900 --> 00:24:30,180
+ já trávím taky s lidmi
+
+439
+00:24:30,180 --> 00:24:31,340
+ spoustu časů
+
+440
+00:24:31,340 --> 00:24:33,540
+ všech věkových,
+
+441
+00:24:33,540 --> 00:24:34,540
+ vzdělanostních,
+
+442
+00:24:34,540 --> 00:24:35,640
+ příjmových skupin
+
+443
+00:24:35,640 --> 00:24:38,840
+ a téma
+
+444
+00:24:38,840 --> 00:24:40,320
+ dramaticky zvýšení
+
+445
+00:24:40,320 --> 00:24:41,920
+ zadlužení pořád není v Česku
+
+446
+00:24:41,920 --> 00:24:42,860
+ jako volební trhák.
+
+447
+00:24:42,860 --> 00:24:44,920
+ To není trhák,
+
+448
+00:24:44,920 --> 00:24:47,360
+ kterým byste získala lidi.
+
+449
+00:24:47,940 --> 00:24:49,980
+ trhákem v českém prostředí
+
+450
+00:24:49,980 --> 00:24:52,120
+ je takové to trošku černé pasažérství.
+
+451
+00:24:52,120 --> 00:24:53,840
+ Ať se zvýší výdaje,
+
+452
+00:24:53,840 --> 00:24:54,880
+ ať se sníží daně.
+
+453
+00:24:55,400 --> 00:24:57,280
+ Ano, ať se zvýší výdaje mně,
+
+454
+00:24:57,280 --> 00:24:59,460
+ ať se sníží daně,
+
+455
+00:24:59,460 --> 00:25:00,440
+ mně tak tež,
+
+456
+00:25:00,440 --> 00:25:03,220
+ ale zároveň ať se sníží deficit.
+
+457
+00:25:03,220 --> 00:25:06,260
+ A ten ať pokryje někdo jiný.
+
+458
+00:25:06,260 --> 00:25:07,500
+ V tom teďka žijeme.
+
+459
+00:25:07,500 --> 00:25:09,300
+ Já tomu říkám léta,
+
+460
+00:25:09,300 --> 00:25:10,680
+ rozpočtová lobotomie.
+
+461
+00:25:10,680 --> 00:25:13,520
+ Kus téhle nelogičnosti,
+
+462
+00:25:13,520 --> 00:25:15,240
+ té nekonzistence si k sobě
+
+463
+00:25:15,240 --> 00:25:16,560
+ nasála politická elita
+
+464
+00:25:16,560 --> 00:25:17,940
+ napříč politickým spektrem.
+
+465
+00:25:18,020 --> 00:25:19,440
+ My s tím bojujeme prostě léta.
+
+466
+00:25:19,440 --> 00:25:22,140
+ A my, na rozdíl od ostatních,
+
+467
+00:25:22,140 --> 00:25:23,900
+ víme, že tohle nefunguje
+
+468
+00:25:23,900 --> 00:25:25,380
+ a že to ve finále končí
+
+469
+00:25:25,380 --> 00:25:28,060
+ jenom tím, co vidíme
+
+470
+00:25:28,060 --> 00:25:28,800
+ v řadě zemí,
+
+471
+00:25:28,800 --> 00:25:30,700
+ předlužených zemí západní Evropy.
+
+472
+00:25:30,700 --> 00:25:31,360
+ To znamená
+
+473
+00:25:31,360 --> 00:25:33,920
+ tou skutečnou paralizou rozpočtovou,
+
+474
+00:25:33,920 --> 00:25:36,200
+ kdy ve Španělsku
+
+475
+00:25:36,200 --> 00:25:37,200
+ prostě od roku 2023
+
+476
+00:25:37,200 --> 00:25:38,760
+ není schválen žádný návrh
+
+477
+00:25:38,760 --> 00:25:39,600
+ státního rozpočtu
+
+478
+00:25:39,600 --> 00:25:41,220
+ a pořád se roluje dál a dál
+
+479
+00:25:41,220 --> 00:25:42,780
+ jenom nějaký provizorní,
+
+480
+00:25:42,780 --> 00:25:44,220
+ kdy ve Francii
+
+481
+00:25:44,220 --> 00:25:45,840
+ vůbec neexistuje možnost
+
+482
+00:25:45,840 --> 00:25:46,460
+ a schopnost
+
+483
+00:25:46,460 --> 00:25:48,180
+ žádný rozpočet schválit.
+
+484
+00:25:48,180 --> 00:25:49,880
+ Ne horší nebo lepší,
+
+485
+00:25:49,880 --> 00:25:50,660
+ ale žádný.
+
+486
+00:25:50,660 --> 00:25:53,960
+ Kdy to, co dělá
+
+487
+00:25:53,960 --> 00:25:55,600
+ administrativa,
+
+488
+00:25:55,600 --> 00:25:57,480
+ vede k dramatickému nárostu zadlužení
+
+489
+00:25:57,480 --> 00:25:58,560
+ a kdy to, co dělá Německo,
+
+490
+00:25:58,560 --> 00:26:00,220
+ vede k nárostu zadlužení Německa
+
+491
+00:26:00,220 --> 00:26:01,820
+ do roku 2029
+
+492
+00:26:01,820 --> 00:26:03,040
+ o 20% bodů.
+
+493
+00:26:03,040 --> 00:26:04,320
+ Ale já prosím říkám,
+
+494
+00:26:04,320 --> 00:26:06,180
+ tohle jsou odstrašující případy,
+
+495
+00:26:06,180 --> 00:26:07,900
+ ne případy hodné následování.
+
+496
+00:26:07,900 --> 00:26:08,640
+ A pořád věřím,
+
+497
+00:26:08,640 --> 00:26:10,320
+ že Češi mají dost rozumu na to,
+
+498
+00:26:10,320 --> 00:26:11,820
+ aby se těmito cestami nepouštěli.
+
+499
+00:26:11,820 --> 00:26:13,860
+ Předseda Národní rozpočtové rady
+
+500
+00:26:13,860 --> 00:26:14,660
+ Mojmir Hampel
+
+501
+00:26:14,660 --> 00:26:16,240
+ byl hostem intervju ČT24.
+
+502
+00:26:16,240 --> 00:26:16,840
+ Děkujeme.
+
+503
+00:26:16,840 --> 00:26:17,620
+ Hezký večer.
+
+504
+00:26:17,620 --> 00:26:18,300
+ Děkuju.
+
+505
+00:26:18,300 --> 00:26:18,960
+ Naskledanou.
+
+506
+00:26:18,960 --> 00:26:21,320
+ A ještě rychlá pozvánka
+
+507
+00:26:21,320 --> 00:26:22,840
+ na dnešní události.
+
+508
+00:26:22,840 --> 00:26:24,960
+ Komentáře o povolebním vyjednávání,
+
+509
+00:26:24,960 --> 00:26:26,540
+ o rozdělení postů ve sněmovně
+
+510
+00:26:26,540 --> 00:26:27,400
+ a taky o tom,
+
+511
+00:26:27,400 --> 00:26:28,600
+ jak se může proměnit
+
+512
+00:26:28,600 --> 00:26:30,000
+ česká zahraniční politika
+
+513
+00:26:30,000 --> 00:26:31,180
+ s možnou novou vládou.
+
+514
+00:26:31,180 --> 00:26:32,180
+ Tady vidíte hosty,
+
+515
+00:26:32,180 --> 00:26:33,600
+ kteří přijdou večer diskutovat
+
+516
+00:26:33,600 --> 00:26:34,620
+ a teď už události.
+
+517
+00:26:34,620 --> 00:26:35,260
+ Naviděnou.
+
